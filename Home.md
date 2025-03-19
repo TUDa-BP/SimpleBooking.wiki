@@ -1,6 +1,6 @@
-# :pushpin: [General Information](#general-information) 
-- [Naming Conventions](#naming-conventions)
-- [Tools in Use](#tools-in-use)
+# :pushpin: [General Information](https://github.com/TUDa-BP/SimpleBooking/wiki/General-Information)
+- [Naming Conventions](https://github.com/TUDa-BP/SimpleBooking/wiki/General-Information#naming-conventions)
+- [Tools in Use](https://github.com/TUDa-BP/SimpleBooking/wiki/General-Information#tools-in-use)
   
 # :open_file_folder: [Project Structure](#project-structure)
 - [File & Folder structure](#file--folder-structure)
