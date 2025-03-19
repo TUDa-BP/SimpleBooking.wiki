@@ -30,9 +30,9 @@
 - [Update Hardware Availability](https://github.com/TUDa-BP/SimpleBooking/wiki/Cloud-Functions#update-hardware-availability)
 - [User Booking Management](https://github.com/TUDa-BP/SimpleBooking/wiki/Cloud-Functions#user-booking-management)
 
-# :white_check_mark: [Testing](#testing)
-- [Unit Testing](#unit-testing)
-- [Manual Testing](#manual-testing)
+# :white_check_mark: [Testing](https://github.com/TUDa-BP/SimpleBooking/wiki/Testing)
+- [Unit Testing](https://github.com/TUDa-BP/SimpleBooking/wiki/Testing#unit-testing)
+- [Manual Testing](https://github.com/TUDa-BP/SimpleBooking/wiki/Testing#manual-testing)
   
 # :book: [Use Cases](#use-cases)
 - [Login](#login)
