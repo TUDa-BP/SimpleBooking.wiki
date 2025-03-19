@@ -2,9 +2,9 @@
 - [Naming Conventions](https://github.com/TUDa-BP/SimpleBooking/wiki/General-Information#naming-conventions)
 - [Tools in Use](https://github.com/TUDa-BP/SimpleBooking/wiki/General-Information#tools-in-use)
   
-# :open_file_folder: [Project Structure](#project-structure)
-- [File & Folder structure](#file--folder-structure)
-- [Env Variables](#env-variables)
+# :open_file_folder: [Project Structure](https://github.com/TUDa-BP/SimpleBooking/wiki/Project-Structure)
+- [File & Folder structure](https://github.com/TUDa-BP/SimpleBooking/wiki/Project-Structure#file--folder-structure)
+- [Env Variables](https://github.com/TUDa-BP/SimpleBooking/wiki/Project-Structure#env-variables)
   
 # :bar_chart: [Database Structure](#database-structure)
 - [General Overview](#general-overview)
