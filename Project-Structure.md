@@ -1,7 +1,3 @@
-# Content
-- [File & Folder Structure](#file--folder-structure)
-- [Env Variables](#env-variables)
-
 ## File & Folder Structure
 
 The file structure can be reviewed in the following file.
