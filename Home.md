@@ -6,12 +6,12 @@
 - [File & Folder structure](https://github.com/TUDa-BP/SimpleBooking/wiki/Project-Structure#file--folder-structure)
 - [Env Variables](https://github.com/TUDa-BP/SimpleBooking/wiki/Project-Structure#env-variables)
   
-# :bar_chart: [Database Structure](#database-structure)
-- [General Overview](#general-overview)
-- [User & Accounts](#user--accounts)
-- [Room & Place Bookings](#room--place-bookings)
-- [Hardware Bookings](#hardware-bookingss)
-- [Relationships & Deletion Settings](#relationships--deletion-settings)
+# :bar_chart: [Database Structure](https://github.com/TUDa-BP/SimpleBooking/wiki/Database-Structure)
+- [General Overview](https://github.com/TUDa-BP/SimpleBooking/wiki/Database-Structure#general-overview)
+- [User & Accounts](https://github.com/TUDa-BP/SimpleBooking/wiki/Database-Structure#user--accounts)
+- [Room & Place Bookings](https://github.com/TUDa-BP/SimpleBooking/wiki/Database-Structure#room--place-bookings)
+- [Hardware Bookings](https://github.com/TUDa-BP/SimpleBooking/wiki/Database-Structure#hardware-bookingss)
+- [Relationships & Deletion Settings](https://github.com/TUDa-BP/SimpleBooking/wiki/Database-Structure#relationships--deletion-settings)
   
 # :rocket: [Cloud Functions](#cloud-functions)
 - [Accountmanagement](#accountmanagement)
