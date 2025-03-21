@@ -331,7 +331,7 @@ This function counts the bookings for the upcoming week and divides them by the 
 
 
 ## Register
-
+The registration Cloud Function is used to complete the user’s registration. Once the user has finished the registration process, they can call this Cloud Function from the email to activate their account. They also have the option to update their user information during this process. Once activated, the email is also marked as verified in Appwrite.
 
 #### Env Variables
 
@@ -461,6 +461,7 @@ These functions ensure a streamlined and efficient way to manage booking deletio
 - Email notifications are rendered using the **EJS template engine**.
 
 ## Storage Location
+The StorageLocation cloud function deletes all storage locations that are not in use from the database. It runs every three months.
 
 #### Env Variables
 
