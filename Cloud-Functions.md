@@ -33,7 +33,6 @@ You will find a list of the env variables that need to be set in the respective 
 |`HWBOOKING_ID`| The ID of the hardware booking collection. |
 | `TIMEQUOTA_ID` | The ID of the time quota colletion. |
 | `TIMEQUOTA_DOC_ID`| The ID of the document in the time quota collection. |
-|`ICAL_BUCKET`| The bucket's ID. | 
 ---
 
 ## Accountmanagement
@@ -294,7 +293,6 @@ an example of the JSON payload:
 - `USER_ID`
 - `PLACE_ID`
 - `PLACEBOOKING_ID`
-- `ICAL_BUCKET`
 
 ### Booking Validation
 
