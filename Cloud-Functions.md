@@ -178,12 +178,44 @@ After execution, previous bookings made by students with the type "reserved" are
 ## Hardware Booking
 The **HardwareBooking** cloud function provides the functionality for hardware booking. The core functionality to check for correct input and sanitize the booking date. After that, a new hardware booking is created in the database. This is necessary to ensure that other cloud functions and view pages display the data correctly. Note that errors may occur if cloud functions are running on a server while you are running the software locally. This can happen when the local time differs from the server time (with respect to the time zone). The payload for the actual booking mechanism is generated in `stores/hardwareBooking.ts`. For safety reasons, we have implemented sanity checks to prevent malicious executions.
 
+An example of the JSON payload:
+```json
+    {
+      "hardwareID": "hardwareID",
+      "startTime": "startTime", 
+      "userID": "userID", 
+      "hardware_eligibility": "hardwareEligibilityOfUser"
+    }
+```
+
 #### Env Variables
 
 - `DB_ID`
 - `USER_ID`
 - `HW_ID`
 - `HWBOOKING_ID`
+
+### Booking Validation
+
+To ensure the integrity of the booking process, the function performs several validation checks:
+
+- It verifies that bookings do not overlap with existing reservations.
+- It ensures that bookings are scheduled for future time slots.
+- It prevents bookings if a user is not eligible for hardware bookings.
+
+### Email Notifications
+
+- The **booking user** receives an email confirmation.
+- Email notifications are rendered using the **EJS template engine**.
+
+
+#### Available API Routes  
+
+The following routes are available for interacting with the *Hardware Booking Function*:  
+
+- `POST /bookhardware` - Book a hardware for its specific max. duration.
+
+These functions ensure a streamlined and efficient way to manage hardware within the system. 
 
 ## Hardware Management
 
