@@ -141,7 +141,7 @@ SimpleRoomBookingTool
 | `VITE_CLOUDFUNCTION_HWMANAGEMENT_ENDPOINTTOGGLEHW`    | The endpoint of the "RoomManagement" cloud function to handle the toggle of a hardware availability. | ✔️   |
 | `VITE_CLOUDFUNCTION_HWMANAGEMENT_ENDPOINTDELETEHW`     | The endpoint of the "RoomManagement" cloud function to handle hardware deletions. | ✔️   |
 | `VITE_RESET_LINK`                                           | The link of the password recovery processes' reset page. | ✔️   |
-| `VITE_PUBLIC_URL`                                            | The public URL of the appwrite instance. | ❌   |
+| `VITE_BACKEND_URL`                                            | The public URL of the appwrite instance. | ❌   |
 | `VITE_PROJECT_ID`                                            | The project ID of the appwrite project connected to the website. | ❌   |
 | `VITE_DB_ID`                                                | The database ID of the appwrite database connected to the website. | ❌   |
 | `VITE_DB_USER_ID`                                           | The ID of the user collection in appwrite. | ❌   |
