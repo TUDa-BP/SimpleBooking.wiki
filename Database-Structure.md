@@ -309,7 +309,7 @@ The "Appwrite-Auth" collection is not part of the actual database system that ne
         Determines the ratio of bookings that is done for the place.
         <br>
         <br>
-        <code>high</code>: a utilization ration of 2/3 or above
+        <code>high</code>: a utilization ratio of 2/3 or above
         <br>
         <code>medium</code>: a utilization of 1/3 or above
         <br>
@@ -467,7 +467,7 @@ The "Appwrite-Auth" collection is not part of the actual database system that ne
         <br>
         <code>reserved</code>: place bookings conducted by <i>students</i> without using time quota.
         <br>
-        <code>room</code>: place bookings that connected to a room booking.
+        <code>room</code>: place bookings that are connected to a room booking.
       </td>
     </tr>
     <tr>
