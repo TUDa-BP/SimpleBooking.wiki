@@ -610,7 +610,7 @@ The "Appwrite-Auth" collection is not part of the actual database system that ne
       <td><code>category</code></td>
       <td>enum</td>
       <td>
-        States the category of the hardwre.
+        States the category of the hardware.
         <br>
         <br>
         <code>Laptops</code>
